@@ -5,3 +5,5 @@ http://www.adafruit.com/products/871
 
 NOAA's info on their REST API:
 http://graphical.weather.gov/xml/rest.php
+
+![weather display](https://github.com/caternuson/rpi-weather/blob/master/images/weather_display.png)
