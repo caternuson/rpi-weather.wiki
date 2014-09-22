@@ -2,7 +2,7 @@ The weather display is basically four Adafruit 8x8 LEDs matrices using I2C conne
 
 crontab entry:
 ```
-0 4,6,8 * * * sudo -E PYTHONPATH=$PYTHONPATH python /home/pi/python/rpi-weather/weatherx.py
+0 4,6,8 * * * sudo -E PYTHONPATH=$PYTHONPATH python /home/pi/rpi-weather/weatherx.py
 ```
 
 Adafruit Mini 8x8 LED Matrix w/I2C Backpack:
